@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Delights - Premium Sweet Shop</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-candy-cane"></i>
+                <span>Paramhans Sweet House</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#sweets" class="nav-link">Sweets</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Paramhans Sweet House</h1>
+            <p>Discover the finest collection of traditional and modern sweets</p>
+            <a href="#sweets" class="cta-button">Explore Sweets</a>
+        </div>
+        <div class="hero-image">
+            <div class="floating-sweets">
+                <div class="sweet-item">🍬</div>
+                <div class="sweet-item">🍪</div>
+                <div class="sweet-item">🍰</div>
+                <div class="sweet-item">🧁</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sweets Section -->
+    <section id="sweets" class="sweets-section">
+        <div class="container">
+            <h2>Our Delicious Sweets</h2>
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="traditional">Traditional</button>
+                <button class="filter-btn" data-filter="modern">Modern</button>
+                <button class="filter-btn" data-filter="chocolate">Chocolate</button>
+            </div>
+            <div class="sweets-grid" id="sweetsGrid">
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About Sweet Delights</h2>
+                    <p>Founded in 1995, Sweet Delights has been crafting the finest sweets for over 25 years. Our passion for quality ingredients and traditional recipes has made us a beloved destination for sweet lovers.</p>
+                    <p>We source the finest ingredients from local farmers and use traditional methods combined with modern techniques to create sweets that are not just delicious but also healthy.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <h3>25+</h3>
+                            <p>Years of Experience</p>
+                        </div>
+                        <div class="stat">
+                            <h3>100+</h3>
+                            <p>Sweet Varieties</p>
+                        </div>
+                        <div class="stat">
+                            <h3>10k+</h3>
+                            <p>Happy Customers</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Sweet making process">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Address</h3>
+                            <p>GovindPur Rohaniya Bajar Varansi</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+91 8858882129</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>singh.sharad0407@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Hours</h3>
+                            <p>Mon-Sat: 6:00 AM - 10:00 PM<br>Sunday: 06:00 AM - 10:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <input type="tel" placeholder="Your Phone">
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sweet Delights</h3>
+                    <p>Bringing sweetness to your life since 1995</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/share/1AjxZtfiiX/"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/o_sharad_o/"><i class="fab fa-instagram"></i></a>
+                        <a href="https://x.com/deitytom"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#sweets">Sweets</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="#sweets">Traditional Sweets</a></li>
+                        <li><a href="#sweets">Modern Desserts</a></li>
+                        <li><a href="#sweets">Chocolate Items</a></li>
+                        <li><a href="#sweets">Seasonal Specials</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 1995 Paramhans Sweet House. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Rating Modal -->
+    <div id="ratingModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Rate This Sweet</h2>
+            <div class="rating-stars">
+                <i class="fas fa-star" data-rating="1"></i>
+                <i class="fas fa-star" data-rating="2"></i>
+                <i class="fas fa-star" data-rating="3"></i>
+                <i class="fas fa-star" data-rating="4"></i>
+                <i class="fas fa-star" data-rating="5"></i>
+            </div>
+            <textarea placeholder="Write your review (optional)" rows="3"></textarea>
+            <div class="photo-upload">
+                <label for="photoInput">Add Photo (optional)</label>
+                <input type="file" id="photoInput" accept="image/*">
+                <div id="photoPreview"></div>
+            </div>
+            <button id="submitRating" class="submit-btn">Submit Rating</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
